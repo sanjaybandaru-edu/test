@@ -6,3 +6,4 @@ dist
 !*.example
 coverage
 prisma/dev.db
+implementation_plan.md
