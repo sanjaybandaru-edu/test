@@ -1,0 +1,272 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Level {
+  LEVEL_I
+  LEVEL_II
+  LEVEL_III
+}
+
+enum LosStatus {
+  TODO
+  IN_PROGRESS
+  REVIEW
+  MASTERED
+}
+
+model User {
+  id           String        @id @default(uuid())
+  email        String        @unique
+  name         String
+  passwordHash String
+  examDate     DateTime?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+  losItems     LosItem[]
+  quizAttempts QuizAttempt[]
+  studyLogs    StudyLog[]
+
+  // New v2 relations
+  highlights      Highlight[]
+  bookmarks       Bookmark[]
+  userNotes       UserNote[]
+  chatSessions    ChatSession[]
+  readingProgress ReadingProgress[]
+  mistakeEntries  MistakeEntry[]
+  weeklyGoals     WeeklyGoal[]
+  coachAlerts     CoachAlert[]
+}
+
+model LosItem {
+  id         String       @id @default(uuid())
+  userId     String
+  user       User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title      String
+  level      Level        @default(LEVEL_I)
+  topic      String
+  moduleId   String?
+  sourcePdf  String?
+  status     LosStatus    @default(TODO)
+  targetDate DateTime?
+  notes      String       @default("")
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+  attempts   QuizAttempt[]
+
+  @@index([userId, status])
+  @@index([userId, level])
+  @@index([userId, moduleId])
+}
+
+model QuizAttempt {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losItemId String?
+  losItem   LosItem? @relation(fields: [losItemId], references: [id], onDelete: SetNull)
+  moduleId  String?
+  score     Int
+  total     Int
+  payload   Json?
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model StudyLog {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  moduleId  String?
+  minutes   Int
+  notes     String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
+
+// === New v2 models ===
+
+model GeneratedLosPage {
+  id            String   @id @default(uuid())
+  moduleId      String
+  losIndex      Int
+  losTitle      String
+  content       Json
+  estimatedTime Int      @default(15)
+  difficulty    String   @default("medium")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  highlights      Highlight[]
+  bookmarks       Bookmark[]
+  notes           UserNote[]
+  chatSessions    ChatSession[]
+  readingProgress ReadingProgress[]
+
+  @@unique([moduleId, losIndex])
+  @@index([moduleId])
+}
+
+model ModuleGeneration {
+  id            String    @id
+  status        String    @default("not_generated")
+  pageCount     Int       @default(0)
+  errorMessage  String?
+  generatedAt   DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model ReadingProgress {
+  id            String    @id @default(uuid())
+  userId        String
+  losPageId     String
+  scrollPercent Float     @default(0)
+  confidence    Int       @default(0)
+  timeSpent     Int       @default(0)
+  lastReadAt    DateTime?
+  nextReviewAt  DateTime?
+  interval      Int       @default(1)
+  easeFactor    Float     @default(2.5)
+  repetitions   Int       @default(0)
+
+  user    User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losPage GeneratedLosPage @relation(fields: [losPageId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, losPageId])
+  @@index([userId, nextReviewAt])
+}
+
+model Highlight {
+  id          String   @id @default(uuid())
+  userId      String
+  losPageId   String
+  sectionId   String
+  startOffset Int
+  endOffset   Int
+  color       String   @default("#FFEB3B")
+  text        String
+  annotation  String?
+  createdAt   DateTime @default(now())
+
+  user    User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losPage GeneratedLosPage @relation(fields: [losPageId], references: [id], onDelete: Cascade)
+
+  @@index([userId, losPageId])
+}
+
+model Bookmark {
+  id        String   @id @default(uuid())
+  userId    String
+  losPageId String
+  label     String?
+  createdAt DateTime @default(now())
+
+  user    User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losPage GeneratedLosPage @relation(fields: [losPageId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, losPageId])
+}
+
+model UserNote {
+  id        String   @id @default(uuid())
+  userId    String
+  losPageId String
+  content   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user    User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losPage GeneratedLosPage @relation(fields: [losPageId], references: [id], onDelete: Cascade)
+
+  @@index([userId, losPageId])
+}
+
+model ChatSession {
+  id        String   @id @default(uuid())
+  userId    String
+  losPageId String?
+  title     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user     User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  losPage  GeneratedLosPage? @relation(fields: [losPageId], references: [id], onDelete: SetNull)
+  messages ChatMessage[]
+}
+
+model ChatMessage {
+  id        String   @id @default(uuid())
+  sessionId String
+  role      String
+  content   String
+  createdAt DateTime @default(now())
+
+  session ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+// === Mistake Journal ===
+model MistakeEntry {
+  id            String   @id @default(uuid())
+  userId        String
+  losItemId     String?
+  moduleId      String?
+  losPageId     String?
+  question      String
+  userAnswer    String
+  correctAnswer String
+  explanation   String   @default("")
+  topic         String   @default("")
+  tags          String   @default("") // comma-separated
+  retested      Boolean  @default(false)
+  retestedAt    DateTime?
+  createdAt     DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([userId, topic])
+  @@index([userId, retested])
+}
+
+// === Weekly Goals ===
+model WeeklyGoal {
+  id          String   @id @default(uuid())
+  userId      String
+  weekStart   DateTime // Monday of the week
+  hoursTarget Float    @default(10)
+  losTarget   Int      @default(5)
+  quizTarget  Int      @default(80) // target score %
+  hoursActual Float    @default(0)
+  losActual   Int      @default(0)
+  quizActual  Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, weekStart])
+  @@index([userId, weekStart])
+}
+
+// === Coach Alerts ===
+model CoachAlert {
+  id        String   @id @default(uuid())
+  userId    String
+  type      String   // e.g. "no_review", "accuracy_drop", "streak_risk", "goal_behind"
+  message   String
+  data      Json?    // additional context
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, read, createdAt])
+}

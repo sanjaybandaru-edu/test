@@ -1,0 +1,3542 @@
+[
+  {
+    "title": "interpret interest rates as required rates of return, discount rates, or opportunity costs and explain an interest rate as the sum of a real risk-free rate and premiums that compensate investors for bearing distinct types of risk",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M01",
+    "moduleTitle": "Rates and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module01_Rates_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret different approaches to return measurement over time and describe their appropriate uses",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M01",
+    "moduleTitle": "Rates and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module01_Rates_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the money-weighted and time-weighted rates of return and evaluate the performance of portfolios based on these measures",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M01",
+    "moduleTitle": "Rates and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module01_Rates_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret annualized return measures and continuously compounded returns, and describe their appropriate uses",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M01",
+    "moduleTitle": "Rates and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module01_Rates_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret major return measures and describe their appropriate uses",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M01",
+    "moduleTitle": "Rates and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module01_Rates_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the present value (PV) of fixed-income and equity instruments based on expected future cash flows",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M02",
+    "moduleTitle": "Time Value of Money in Finance",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module02_Time_Value_of_Money_in_Finance.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the implied return of fixed-income instruments and required return and implied growth of equity instruments given the present value (PV) and cash flows",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M02",
+    "moduleTitle": "Time Value of Money in Finance",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module02_Time_Value_of_Money_in_Finance.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the cash flow additivity principle, its importance for the no-arbitrage condition, and its use in calculating implied forward interest rates, forward exchange rates, and option values",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M02",
+    "moduleTitle": "Time Value of Money in Finance",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module02_Time_Value_of_Money_in_Finance.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate, interpret, and evaluate measures of central tendency and location to address an investment problem",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M03",
+    "moduleTitle": "Statistical Measures of Asset Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module03_Statistical_Measures_of_Asset_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate, interpret, and evaluate measures of dispersion to address an investment problem",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M03",
+    "moduleTitle": "Statistical Measures of Asset Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module03_Statistical_Measures_of_Asset_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "interpret and evaluate measures of skewness and kurtosis to address an investment problem",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M03",
+    "moduleTitle": "Statistical Measures of Asset Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module03_Statistical_Measures_of_Asset_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "interpret correlation between two variables to address an investment problem",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M03",
+    "moduleTitle": "Statistical Measures of Asset Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module03_Statistical_Measures_of_Asset_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate expected values, variances, and standard deviations and demonstrate their application to investment problems",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M04",
+    "moduleTitle": "Probability Trees and Conditional Expectations",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module04_Probability_Trees_and_Conditional_Expectations.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "formulate an investment problem as a probability tree and explain the use of conditional expectations in investment application",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M04",
+    "moduleTitle": "Probability Trees and Conditional Expectations",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module04_Probability_Trees_and_Conditional_Expectations.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret an updated probability in an investment setting using Bayes’ formula",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M04",
+    "moduleTitle": "Probability Trees and Conditional Expectations",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module04_Probability_Trees_and_Conditional_Expectations.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the expected value, variance, standard deviation, covariances, and correlations of portfolio returns",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M05",
+    "moduleTitle": "Portfolio Mathematics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module05_Portfolio_Mathematics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the covariance and correlation of portfolio returns using a joint probability function for returns",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M05",
+    "moduleTitle": "Portfolio Mathematics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module05_Portfolio_Mathematics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define shortfall risk, calculate the safety-first ratio, and identify an optimal portfolio using Roy’s safety-first criterion",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M05",
+    "moduleTitle": "Portfolio Mathematics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module05_Portfolio_Mathematics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the relationship between normal and lognormal distributions and why the lognormal distribution is used to model asset prices when using continuously compounded asset returns",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M06",
+    "moduleTitle": "Simulation Methods",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module06_Simulation_Methods.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe Monte Carlo simulation and explain how it can be used in investment applications",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M06",
+    "moduleTitle": "Simulation Methods",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module06_Simulation_Methods.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the use of bootstrap resampling in conducting a simulation based on observed data in investment applications",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M06",
+    "moduleTitle": "Simulation Methods",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module06_Simulation_Methods.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare and contrast simple random, stratified random, cluster, convenience, and judgmental sampling and their implications for sampling error in an investment problem",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M07",
+    "moduleTitle": "Estimation and Inference",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module07_Estimation_and_Inference.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the central limit theorem and its importance for the distribution and standard error of the sample mean",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M07",
+    "moduleTitle": "Estimation and Inference",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module07_Estimation_and_Inference.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the use of resampling (bootstrap, jackknife) to estimate the sampling distribution of a statistic",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M07",
+    "moduleTitle": "Estimation and Inference",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module07_Estimation_and_Inference.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain hypothesis testing and its components, including statistical significance, Type I and Type II errors, and the power of a test.",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M08",
+    "moduleTitle": "Hypothesis Testing",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module08_Hypothesis_Testing.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "construct hypothesis tests and determine their statistical significance, the associated Type I and Type II errors, and power of the test given a significance level",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M08",
+    "moduleTitle": "Hypothesis Testing",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module08_Hypothesis_Testing.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare and contrast parametric and nonparametric tests, and describe situations where each is the more appropriate type of test",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M08",
+    "moduleTitle": "Hypothesis Testing",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module08_Hypothesis_Testing.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain parametric and nonparametric tests of the hypothesis that the population correlation coefficient equals zero, and determine whether the hypothesis is rejected at a given level of significance",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M09",
+    "moduleTitle": "Parametric and Non-Parametric Tests of Independence",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module09_Parametric_and_Non-Parametric_Tests_of_Independence.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain tests of independence based on contingency table data",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M09",
+    "moduleTitle": "Parametric and Non-Parametric Tests of Independence",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module09_Parametric_and_Non-Parametric_Tests_of_Independence.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe a simple linear regression model, how the least squares criterion is used to estimate regression coefficients, and the interpretation of these coefficients",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the assumptions underlying the simple linear regression model, and describe how residuals and residual plots indicate if these assumptions may have been violated",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret measures of fit and formulate and evaluate tests of fit and of regression coefficients in a simple linear regression",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the use of analysis of variance (ANOVA) in regression analysis, interpret ANOVA results, and calculate and interpret the standard error of estimate in a simple linear regression",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the predicted value for the dependent variable, and a prediction interval for it, given an estimated linear regression model and a value for the independent variable",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe different functional forms of simple linear regressions",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M10",
+    "moduleTitle": "Simple Linear Regression",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module10_Simple_Linear_Regression.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe aspects of “fintech” that are directly relevant for the gathering and analyzing of financial data.",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M11",
+    "moduleTitle": "Introduction to Big Data Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module11_Introduction_to_Big_Data_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe Big Data, artificial intelligence, and machine learning",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M11",
+    "moduleTitle": "Introduction to Big Data Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module11_Introduction_to_Big_Data_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe applications of Big Data and Data Science to investment management",
+    "level": "Level I",
+    "topic": "Quantitative Methods",
+    "moduleId": "V1_Quant-M11",
+    "moduleTitle": "Introduction to Big Data Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V1_Quant/Module11_Introduction_to_Big_Data_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain ethics",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the role of a code of ethics in defining a profession",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe professions and how they establish trust",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the need for high ethical standards in investment management",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain professionalism in investment management",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify challenges to ethical behavior",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare and contrast ethical standards with legal standards",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe a framework for ethical decision making",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M01",
+    "moduleTitle": "Ethics and Trust in the Investment Profession",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module01_Ethics_and_Trust_in_the_Investment_Profession.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the structure of the CFA Institute Professional Conduct Program and the process for the enforcement of the Code and Standards",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M02",
+    "moduleTitle": "Code of Ethics and Standards of Professional Conduct",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module02_Code_of_Ethics_and_Standards_of_Professional_Conduct.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify the six components of the Code of Ethics and the seven Standards of Professional Conduct",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M02",
+    "moduleTitle": "Code of Ethics and Standards of Professional Conduct",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module02_Code_of_Ethics_and_Standards_of_Professional_Conduct.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the ethical responsibilities required by the Code and Standards, including the sub-sections of each Standard",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M02",
+    "moduleTitle": "Code of Ethics and Standards of Professional Conduct",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module02_Code_of_Ethics_and_Standards_of_Professional_Conduct.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "demonstrate the application of the Code of Ethics and Standards of Professional Conduct to situations involving issues of professional integrity",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M03",
+    "moduleTitle": "Guidance for Standards I-VII",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module03_Guidance_for_Standards_I-VII.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "recommend practices and procedures designed to prevent violations of the Code of Ethics and Standards of Professional Conduct",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M03",
+    "moduleTitle": "Guidance for Standards I-VII",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module03_Guidance_for_Standards_I-VII.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify conduct that conforms to the Code and Standards and conduct that violates the Code and Standards STANDARD I: PROFESSIONALISM Standard I(A) Knowledge of the Law Members and Candidates must understand and comply with all applicable laws, rules, and regulations (including the CFA Institute Code of Ethics and Standards of Professional Conduct) of any government, regulatory organization, licensing agency, or professional association governing their professional activities. In the event of conflict, Members and Candidates must comply with the more strict law, rule, or regulation. Members and Candidates must not knowingly participate or assist in and must dissociate from any violation of such laws, rules, or regulations. Guidance Highlights: Relationship between the Code and Standards and Applicable Law Participation in or Association with Violations by Others Investment Products and Applicable Laws 1 3 Learning Module 3 Guidance for Standards I–VII 54 Members and candidates must understand the applicable laws and regulations of the countries and jurisdictions where they engage in professional activities. These activities may include, but are not limited to, trading of securities or other financial instruments, providing investment advice, conducting research, or performing other investment services. On the basis of their reasonable and good faith understanding, members and candidates must comply with the laws and regulations that directly govern their professional activities and resulting outcomes and that protect the interests of the clients. When questions arise, members and candidates should know their firm’s policies and procedures for accessing compliance guidance. This standard does not require members and candidates to become experts, however, in compliance. Additionally, members and candidates are not required to have detailed knowledge of or be experts on all the laws that could potentially govern their activities. During times of changing regulations, members and candidates must remain vigilant in maintaining their knowledge of the requirements for their professional activities. New financial products and processes, along with uncovered ethical missteps, create an environment for recurring and potentially wide-ranging regulatory changes. Members and candidates are also continually provided improved and enhanced methods of communicating with both clients and potential clients, such as mobile applications and web-based social networking platforms. As new local, regional, and global requirements are updated to address these and other changes, members, candidates, and their firms must adjust their procedures and practices to remain in compliance. Relationship between the Code and Standards and Applicable Law Some members or candidates may live, work, or provide investment services to clients living in a country that has no law or regulation governing a particular action or that has laws or regulations that differ from the requirements of the Code and Standards. When applicable law and the Code and Standards require different conduct, mem- bers and candidates must follow the more strict of the applicable law or the Code and Standards. “Applicable law” is the law that governs the member’s or candidate’s conduct. Which law applies will depend on the particular facts and circumstances of each case. The “more strict” law or regulation is the law or regulation that imposes greater restrictions on the action of the member or candidate or calls for the member or candidate to exert a greater degree of action that protects the interests of investors. For example, applicable law or regulation may not require members and candidates to disclose referral fees received from or paid to others for the recommendation of investment products or services. Because the Code and Standards impose this obli- gation, however, members and candidates must disclose the existence of such fees. Members and candidates must adhere to the following principles: Members and candidates must comply with applicable laws or regulations related to their professional activities. Members and candidates must not engage in conduct that constitutes a vio- lation of the Code and Standards, even though it may otherwise be legal. In the absence of any applicable law or regulation or when the Code and Standards impose a higher degree of responsibility than applicable laws and regulations, members and candidates must adhere to the Code and Standards. Applications of these principles are outlined in Exhibit 1. The applicable laws governing the responsibilities of a member or candidate should be viewed as the minimal threshold of acceptable actions. When members and can- didates take actions that exceed the minimal requirements, they further support the conduct required of Standard I(A). Standard I: Professionalism 55 CFA Institute members are obligated to abide by the CFA Institute Articles of Incorporation, Bylaws, Code of Ethics, Standards of Professional Conduct, Rules of Procedure, Membership Agreement, and other applicable rules promulgated by CFA Institute, all as amended periodically. CFA candidates who are not members must also abide by these documents (except for the Membership Agreement) as well as rules and regulations related to the administration of the CFA® exam, the Candidate Responsibility Statement, and the Candidate Pledge. Participation in or Association with Violations by Others Members and candidates are responsible for violations in which they knowingly par- ticipate or assist. Although members and candidates are presumed to have knowledge of all applicable laws, rules, and regulations, CFA Institute acknowledges that mem- bers may not recognize violations if they are not aware of all the facts giving rise to the violations. Standard I(A) applies when members and candidates know or should know that their conduct may contribute to a violation of applicable laws, rules, or regulations or the Code and Standards. If a member or candidate has reasonable grounds to believe that imminent or ongoing client or employer activities are illegal or unethical, the member or candi- date must dissociate, or separate, from the activity. In extreme cases, dissociation may require a member or candidate to leave his or her employment. Members and candidates may take the following intermediate steps to dissociate from ethical vio- lations of others when direct discussions with the person or persons committing the violation are unsuccessful. The first step should be to attempt to stop the behavior by bringing it to the attention of the employer through a supervisor or the firm’s compli- ance department. If this attempt is unsuccessful, then members and candidates have a responsibility to step away and dissociate from the activity. Dissociation practices will differ on the basis of the member’s or candidate’s role in the investment industry. It may include removing one’s name from written reports or recommendations, asking for a different assignment, or refusing to accept a new client or continue to advise a current client. Inaction combined with continuing association with those involved in illegal or unethical conduct may be construed as participation or assistance in the illegal or unethical conduct. CFA Institute strongly encourages members and candidates to report potential violations of the Code and Standards committed by fellow members and candidates. Although a failure to report is less likely to be construed as a violation than a failure to dissociate from unethical conduct, the impact of inactivity on the integrity of capital markets can be significant. Although the Code and Standards do not compel members and candidates to report violations to their governmental or regulatory organizations unless such disclosure is mandatory under applicable law (voluntary reporting is often referred to as whistleblowing), such disclosure may be prudent under certain circumstances. Members and candidates should consult their legal and compliance advisers for guidance. Additionally, CFA Institute encourages members, nonmembers, clients, and the investing public to report violations of the Code and Standards by CFA Institute members or CFA candidates by submitting a complaint in writing to the CFA Institute Professional Conduct Program via e-mail (pcprogram@cfainstitute.org) or the CFA Institute website (www.cfainstitute.org). Investment Products and Applicable Laws Members and candidates involved in creating or maintaining investment services or investment products or packages of securities and/or derivatives should be mindful of where these products or packages will be sold as well as their places of origina- tion. The applicable laws and regulations of the countries or regions of origination and expected sale should be understood by those responsible for the supervision of Learning Module 3 Guidance for Standards I–VII 56 the services or creation and maintenance of the products or packages. Members or candidates should make reasonable efforts to review whether associated firms that are distributing products or services developed by their employing firm also abide by the laws and regulations of the countries and regions of distribution. Members and candidates should undertake the necessary due diligence when transacting cross-border business to understand the multiple applicable laws and regulations in order to protect the reputation of their firm and themselves. Given the complexity that can arise with business transactions in today’s market, there may be some uncertainty surrounding which laws or regulations are considered applicable when activities are being conducted in multiple jurisdictions. Members and candidates should seek the appropriate guidance, potentially including the firm’s compliance or legal departments and legal counsel outside the organization, to gain a reasonable understanding of their responsibilities and how to implement them appropriately. Exhibit 1: Global Application of the Code and Standards Members and candidates who practice in multiple jurisdictions may be subject to varied securities laws and regulations. If applicable law is stricter than the requirements of the Code and Standards, members and candidates must adhere to applicable law; otherwise, they must adhere to the Code and Standards. The following chart provides illustrations involving a member who may be subject to the securities laws and regulations of three different types of countries: NS: country with no securities laws or regulations LS: country with less strict securities laws and regulations than the Code and Standards MS: country with more strict securities laws and regulations than the Code and Standards Applicable Law Duties Explanation Member resides in NS country, does business in LS country; LS law applies. Member must adhere to the Code and Standards. Because applicable law is less strict than the Code and Standards, the member must adhere to the Code and Standards. Member resides in NS country, does business in MS country; MS law applies. Member must adhere to the law of MS country. Because applicable law is stricter than the Code and Standards, member must adhere to the more strict applicable law. Member resides in LS country, does business in NS country; LS law applies. Member must adhere to the Code and Standards. Because applicable law is less strict than the Code and Standards, member must adhere to the Code and Standards. Member resides in LS country, does business in MS country; MS law applies. Member must adhere to the law of MS country. Because applicable law is stricter than the Code and Standards, member must adhere to the more strict applicable law. Standard I: Professionalism 57 Applicable Law Duties Explanation Member resides in LS country, does business in NS country; LS law applies, but it states that law of locality where business is conducted governs. Member must adhere to the Code and Standards. Because applicable law states that the law of the local- ity where the business is conducted governs and there is no local law, the member must adhere to the Code and Standards. Member resides in LS country, does business in MS country; LS law applies, but it states that law of locality where business is conducted governs. Member must adhere to the law of MS country. Because applicable law of the locality where the business is conducted governs and local law is stricter than the Code and Standards, member must adhere to the more strict applicable law. Member resides in MS country, does business in LS country; MS law applies. Member must adhere to the law of MS country. Because applicable law is stricter than the Code and Standards, member must adhere to the more strict applicable law. Member resides in MS country, does business in LS country; MS law applies, but it states that law of locality where business is conducted governs. Member must adhere to the Code and Standards. Because applicable law states that the law of the local- ity where the business is conducted governs and local law is less strict than the Code and Standards, member must adhere to the Code and Standards. Member resides in MS country, does business in LS country with a client who is a citizen of LS country; MS law applies, but it states that the law of the client’s home country governs. Member must adhere to the Code and Standards. Because applicable law states that the law of the client’s home country governs (which is less strict than the Code and Standards), member must adhere to the Code and Standards. Member resides in MS country, does business in LS country with a client who is a citizen of MS country; MS law applies, but it states that the law of the client’s home country governs. Member must adhere to the law of MS country. Because applicable law states that the law of the client’s home country governs and the law of the client’s home country is stricter than the Code and Standards, the member must adhere to the more strict applicable law. Learning Module 3 Guidance for Standards I–VII 58 STANDARD I(A): RECOMMENDED PROCEDURES Members and Candidates Suggested methods by which members and candidates can acquire and maintain understanding of applicable laws, rules, and regulations include the following: Stay informed: Members and candidates should establish or encourage their employers to establish a procedure by which employees are regularly informed about changes in applicable laws, rules, regulations, and case law. In many instances, the employer’s compliance department or legal counsel can provide such information in the form of memorandums distributed to employees in the organization. Also, participation in an internal or external continuing education program is a practical method of staying current. Review procedures: Members and candidates should review, or encourage their employers to review, the firm’s written compliance procedures on a regular basis to ensure that the procedures reflect current law and provide adequate guidance to employees about what is permissible conduct under the law and/or the Code and Standards. Recommended compliance pro- cedures for specific items of the Code and Standards are discussed in this Handbook in the “Guidance” sections associated with each standard. Maintain current files: Members and candidates should maintain or encour- age their employers to maintain readily accessible current reference copies of applicable statutes, rules, regulations, and important cases. Distribution Area Laws Members and candidates should make reasonable efforts to understand the applicable laws—both country and regional—for the countries and regions where their investment products are developed and are most likely to be distributed to clients. Legal Counsel When in doubt about the appropriate action to undertake, it is recommended that a member or candidate seek the advice of compliance personnel or legal counsel concerning legal requirements. If a potential violation is being committed by a fellow employee, it may also be prudent for the member or candidate to seek the advice of the firm’s compliance department or legal counsel. Dissociation When dissociating from an activity that violates the Code and Standards, members and candidates should document the violation and urge their firms to attempt to persuade the perpetrator(s) to cease such conduct. To dissociate from the conduct, a member or candidate may have to resign his or her employment. 2",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M03",
+    "moduleTitle": "Guidance for Standards I-VII",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module03_Guidance_for_Standards_I-VII.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain why the GIPS standards were created, who can claim compliance, and who benefits from compliance",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M04",
+    "moduleTitle": "Introduction to the Global Investment Performance Standards GIPS",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module04_Introduction_to_the_Global_Investment_Performance_Standards_GIPS.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the key concepts of the GIPS Standards for Firms",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M04",
+    "moduleTitle": "Introduction to the Global Investment Performance Standards GIPS",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module04_Introduction_to_the_Global_Investment_Performance_Standards_GIPS.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the purpose of composites in performance reporting",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M04",
+    "moduleTitle": "Introduction to the Global Investment Performance Standards GIPS",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module04_Introduction_to_the_Global_Investment_Performance_Standards_GIPS.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the fundamentals of compliance, including the recommendations of the GIPS standards with respect to the definition of the firm and the firm’s definition of discretion",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M04",
+    "moduleTitle": "Introduction to the Global Investment Performance Standards GIPS",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module04_Introduction_to_the_Global_Investment_Performance_Standards_GIPS.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the concept of independent verification",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M04",
+    "moduleTitle": "Introduction to the Global Investment Performance Standards GIPS",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module04_Introduction_to_the_Global_Investment_Performance_Standards_GIPS.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate practices, policies, and conduct relative to the CFA Institute Code of Ethics and Standards of Professional Conduct",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M05",
+    "moduleTitle": "Ethics Application",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module05_Ethics_Application.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how the practices, policies, and conduct do or do not violate the CFA Institute Code of Ethics and Standards of Professional Conduct",
+    "level": "Level I",
+    "topic": "Ethics",
+    "moduleId": "V10_Ethics-M05",
+    "moduleTitle": "Ethics Application",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V10_Ethics/Module05_Ethics_Application.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "determine and interpret breakeven and shutdown points of production, as well as how economies and diseconomies of scale affect costs under perfect and imperfect competition",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M01",
+    "moduleTitle": "The Firm and Market Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module01_The_Firm_and_Market_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics of perfect competition, monopolistic competition, oligopoly, and pure monopoly",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M01",
+    "moduleTitle": "The Firm and Market Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module01_The_Firm_and_Market_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain supply and demand relationships under monopolistic competition, including the optimal price and output for firms as well as pricing strategy",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M01",
+    "moduleTitle": "The Firm and Market Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module01_The_Firm_and_Market_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain supply and demand relationships under oligopoly, including the optimal price and output for firms as well as pricing strategy",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M01",
+    "moduleTitle": "The Firm and Market Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module01_The_Firm_and_Market_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify the type of market structure within which a firm operates and describe the use and limitations of concentration measures",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M01",
+    "moduleTitle": "The Firm and Market Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module01_The_Firm_and_Market_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the business cycle and its phases",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M02",
+    "moduleTitle": "Understanding Business Cycles",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module02_Understanding_Business_Cycles.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe credit cycles",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M02",
+    "moduleTitle": "Understanding Business Cycles",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module02_Understanding_Business_Cycles.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how resource use, consumer and business activity, housing sector activity, and external trade sector activity vary over the business cycle and describe their measurement using economic indicators",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M02",
+    "moduleTitle": "Understanding Business Cycles",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module02_Understanding_Business_Cycles.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare monetary and fiscal policy",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M03",
+    "moduleTitle": "Fiscal Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module03_Fiscal_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe roles and objectives of fiscal policy as well as arguments as to whether the size of a national debt relative to GDP matters",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M03",
+    "moduleTitle": "Fiscal Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module03_Fiscal_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe tools of fiscal policy, including their advantages and disadvantages",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M03",
+    "moduleTitle": "Fiscal Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module03_Fiscal_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the implementation of fiscal policy and difficulties of implementation as well as whether a fiscal policy is expansionary or contractionary",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M03",
+    "moduleTitle": "Fiscal Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module03_Fiscal_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the roles and objectives of central banks",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M04",
+    "moduleTitle": "Monetary Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module04_Monetary_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe tools used to implement monetary policy tools and the monetary transmission mechanism, and explain the relationships between monetary policy and economic growth, inflation, interest, and exchange rates",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M04",
+    "moduleTitle": "Monetary Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module04_Monetary_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe qualities of effective central banks; contrast their use of inflation, interest rate, and exchange rate targeting in expansionary or contractionary monetary policy; and describe the limitations of monetary policy",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M04",
+    "moduleTitle": "Monetary Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module04_Monetary_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the interaction of monetary and fiscal policy",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M04",
+    "moduleTitle": "Monetary Policy",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module04_Monetary_Policy.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe geopolitics from a cooperation versus competition perspective",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe geopolitics and its relationship with globalization",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe functions and objectives of the international organizations that facilitate trade, including the World Bank, the International Monetary Fund, and the World Trade Organization",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe geopolitical risk",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe tools of geopolitics and their impact on regions and economies",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the impact of geopolitical risk on investments",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M05",
+    "moduleTitle": "Introduction to Geopolitics",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module05_Introduction_to_Geopolitics.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the benefits and costs of international trade",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M06",
+    "moduleTitle": "International Trade",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module06_International_Trade.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare types of trade restrictions, such as tariffs, quotas, and export subsidies, and their economic implications",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M06",
+    "moduleTitle": "International Trade",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module06_International_Trade.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain motivations for and advantages of trading blocs, common markets, and economic unions",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M06",
+    "moduleTitle": "International Trade",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module06_International_Trade.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the foreign exchange market, including its functions and participants, distinguish between nominal and real exchange rates, and calculate and interpret the percentage change in a currency relative to another currency",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M07",
+    "moduleTitle": "Capital Flows and the FX Market",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module07_Capital_Flows_and_the_FX_Market.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe exchange rate regimes and explain the effects of exchange rates on countries’ international trade and capital flows",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M07",
+    "moduleTitle": "Capital Flows and the FX Market",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module07_Capital_Flows_and_the_FX_Market.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe common objectives of capital restrictions imposed by governments",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M07",
+    "moduleTitle": "Capital Flows and the FX Market",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module07_Capital_Flows_and_the_FX_Market.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret currency cross-rates",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M08",
+    "moduleTitle": "Exchange Rate Calculations",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module08_Exchange_Rate_Calculations.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the arbitrage relationship between spot and forward exchange rates and interest rates, calculate a forward rate using points or in percentage terms, and interpret a forward discount or premium",
+    "level": "Level I",
+    "topic": "Economics",
+    "moduleId": "V2_Econ-M08",
+    "moduleTitle": "Exchange Rate Calculations",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V2_Econ/Module08_Exchange_Rate_Calculations.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the organizational forms of businesses",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M01",
+    "moduleTitle": "Organizational Forms Corporate Issuer Features and Ownership",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module01_Organizational_Forms_Corporate_Issuer_Features_and_Ownership.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe key features of corporate issuers",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M01",
+    "moduleTitle": "Organizational Forms Corporate Issuer Features and Ownership",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module01_Organizational_Forms_Corporate_Issuer_Features_and_Ownership.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare publicly and privately owned corporate issuers",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M01",
+    "moduleTitle": "Organizational Forms Corporate Issuer Features and Ownership",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module01_Organizational_Forms_Corporate_Issuer_Features_and_Ownership.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the financial claims and motivations of lenders and shareholders",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M02",
+    "moduleTitle": "Investors and Other Stakeholders",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module02_Investors_and_Other_Stakeholders.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe a company’s stakeholder groups and compare their interests",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M02",
+    "moduleTitle": "Investors and Other Stakeholders",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module02_Investors_and_Other_Stakeholders.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe environmental, social, and governance factors of corporate issuers considered by investors",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M02",
+    "moduleTitle": "Investors and Other Stakeholders",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module02_Investors_and_Other_Stakeholders.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the principal-agent relationship and conflicts that may arise between stakeholder groups",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M03",
+    "moduleTitle": "Corporate Governance Conflicts Mechanisms Risks and Benefits",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module03_Corporate_Governance_Conflicts_Mechanisms_Risks_and_Benefits.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe corporate governance and mechanisms to manage stakeholder relationships and mitigate associated risks",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M03",
+    "moduleTitle": "Corporate Governance Conflicts Mechanisms Risks and Benefits",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module03_Corporate_Governance_Conflicts_Mechanisms_Risks_and_Benefits.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe potential risks of poor corporate governance and stakeholder management and benefits of effective corporate governance and stakeholder management",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M03",
+    "moduleTitle": "Corporate Governance Conflicts Mechanisms Risks and Benefits",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module03_Corporate_Governance_Conflicts_Mechanisms_Risks_and_Benefits.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the cash conversion cycle and compare issuers’ cash conversion cycles",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M04",
+    "moduleTitle": "Working Capital and Liquidity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module04_Working_Capital_and_Liquidity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain liquidity and compare issuers’ liquidity levels",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M04",
+    "moduleTitle": "Working Capital and Liquidity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module04_Working_Capital_and_Liquidity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe issuers’ objectives and compare methods for managing working capital and liquidity",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M04",
+    "moduleTitle": "Working Capital and Liquidity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module04_Working_Capital_and_Liquidity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of capital investments",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M05",
+    "moduleTitle": "Capital Investments and Capital Allocation",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module05_Capital_Investments_and_Capital_Allocation.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the capital allocation process, calculate net present value (NPV), internal rate of return (IRR), and return on invested capital (ROIC), and contrast their use in capital allocation",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M05",
+    "moduleTitle": "Capital Investments and Capital Allocation",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module05_Capital_Investments_and_Capital_Allocation.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe principles of capital allocation and common capital allocation pitfalls",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M05",
+    "moduleTitle": "Capital Investments and Capital Allocation",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module05_Capital_Investments_and_Capital_Allocation.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of real options relevant to capital investments",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M05",
+    "moduleTitle": "Capital Investments and Capital Allocation",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module05_Capital_Investments_and_Capital_Allocation.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the weighted-average cost of capital for a company",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M06",
+    "moduleTitle": "Capital Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module06_Capital_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain factors affecting capital structure and the weighted-average cost of capital",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M06",
+    "moduleTitle": "Capital Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module06_Capital_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the Modigliani–Miller propositions regarding capital structure",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M06",
+    "moduleTitle": "Capital Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module06_Capital_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe optimal and target capital structures",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M06",
+    "moduleTitle": "Capital Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module06_Capital_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe key features of business models",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M07",
+    "moduleTitle": "Business Models",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module07_Business_Models.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe various types of business models",
+    "level": "Level I",
+    "topic": "Corporate Issuers",
+    "moduleId": "V3_CI-M07",
+    "moduleTitle": "Business Models",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V3_CI/Module07_Business_Models.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the steps in the financial statement analysis framework",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M01",
+    "moduleTitle": "Introduction to Financial Statement Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module01_Introduction_to_Financial_Statement_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the roles of financial statement analysis",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M01",
+    "moduleTitle": "Introduction to Financial Statement Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module01_Introduction_to_Financial_Statement_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the importance of regulatory filings, financial statement notes and supplementary information, management’s commentary, and audit reports",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M01",
+    "moduleTitle": "Introduction to Financial Statement Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module01_Introduction_to_Financial_Statement_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe implications for financial analysis of alternative financial reporting systems and the importance of monitoring developments in financial reporting standards",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M01",
+    "moduleTitle": "Introduction to Financial Statement Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module01_Introduction_to_Financial_Statement_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe information sources that analysts use in financial statement analysis besides annual and interim financial reports 1 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 1 Introduction to Financial Statement Analysis 4",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M01",
+    "moduleTitle": "Introduction to Financial Statement Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module01_Introduction_to_Financial_Statement_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe general principles of revenue recognition, specific revenue recognition applications, and implications of revenue recognition choices for financial analysis",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M02",
+    "moduleTitle": "Analyzing Income Statements",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module02_Analyzing_Income_Statements.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe general principles of expense recognition, specific expense recognition applications, implications of expense recognition choices for financial analysis and contrast costs that are capitalized versus those that are expensed in the period in which they are incurred",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M02",
+    "moduleTitle": "Analyzing Income Statements",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module02_Analyzing_Income_Statements.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the financial reporting treatment and analysis of non-recurring items (including discontinued operations, unusual or infrequent items) and changes in accounting policies",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M02",
+    "moduleTitle": "Analyzing Income Statements",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module02_Analyzing_Income_Statements.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how earnings per share is calculated and calculate and interpret a company’s basic and diluted earnings per share for companies with simple and complex capital structures including those with antidilutive securities",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M02",
+    "moduleTitle": "Analyzing Income Statements",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module02_Analyzing_Income_Statements.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate a company’s financial performance using common-size income statements and financial ratios based on the income statement 2 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 2 Analyzing Income Statements 38",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M02",
+    "moduleTitle": "Analyzing Income Statements",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module02_Analyzing_Income_Statements.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting and disclosures related to intangible assets",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M03",
+    "moduleTitle": "Analyzing Balance Sheets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module03_Analyzing_Balance_Sheets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting and disclosures related to goodwill",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M03",
+    "moduleTitle": "Analyzing Balance Sheets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module03_Analyzing_Balance_Sheets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting and disclosures related to financial instruments",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M03",
+    "moduleTitle": "Analyzing Balance Sheets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module03_Analyzing_Balance_Sheets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting and disclosures related to non-current liabilities",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M03",
+    "moduleTitle": "Analyzing Balance Sheets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module03_Analyzing_Balance_Sheets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret common-size balance sheets and related financial ratios",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M03",
+    "moduleTitle": "Analyzing Balance Sheets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module03_Analyzing_Balance_Sheets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how the cash flow statement is linked to the income statement and the balance sheet",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M04",
+    "moduleTitle": "Analyzing Statements of Cash Flows I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module04_Analyzing_Statements_of_Cash_Flows_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the steps in the preparation of direct and indirect cash flow statements, including how cash flows can be computed using income statement and balance sheet data",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M04",
+    "moduleTitle": "Analyzing Statements of Cash Flows I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module04_Analyzing_Statements_of_Cash_Flows_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "demonstrate the conversion of cash flows from the indirect to direct method contrast cash flow statements prepared under International Financial Reporting Standards (IFRS) and US generally accepted accounting principles (US GAAP) 4 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 4 Analyzing Statements of Cash Flows I 124",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M04",
+    "moduleTitle": "Analyzing Statements of Cash Flows I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module04_Analyzing_Statements_of_Cash_Flows_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze and interpret both reported and common-size cash flow statements",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M05",
+    "moduleTitle": "Analyzing Statements of Cash Flows II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module05_Analyzing_Statements_of_Cash_Flows_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret free cash flow to the firm, free cash flow to equity, and performance and coverage cash flow ratios",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M05",
+    "moduleTitle": "Analyzing Statements of Cash Flows II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module05_Analyzing_Statements_of_Cash_Flows_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the measurement of inventory at the lower of cost and net realisable value and its implications for financial statements and ratios",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M06",
+    "moduleTitle": "Analysis of Inventories",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module06_Analysis_of_Inventories.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and explain how inflation and deflation of inventory costs affect the financial statements and ratios of companies that use different inventory valuation methods",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M06",
+    "moduleTitle": "Analysis of Inventories",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module06_Analysis_of_Inventories.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the presentation and disclosures relating to inventories and explain issues that analysts should consider when examining a company’s inventory disclosures and other sources of information",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M06",
+    "moduleTitle": "Analysis of Inventories",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module06_Analysis_of_Inventories.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the financial reporting of the following types of intangible assets: purchased, internally developed, and acquired in a business combination",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M07",
+    "moduleTitle": "Analysis of Long-Term Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module07_Analysis_of_Long-Term_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain and evaluate how impairment and derecognition of property, plant, and equipment and intangible assets affect the financial statements and ratios",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M07",
+    "moduleTitle": "Analysis of Long-Term Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module07_Analysis_of_Long-Term_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze and interpret financial statement disclosures regarding property, plant, and equipment and intangible assets",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M07",
+    "moduleTitle": "Analysis of Long-Term Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module07_Analysis_of_Long-Term_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting of leases from the perspectives of lessors and lessees",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M08",
+    "moduleTitle": "Topics in Long-Term Liabilities and Equity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module08_Topics_in_Long-Term_Liabilities_and_Equity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the financial reporting of defined contribution, defined benefit, and stock-based compensation plans",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M08",
+    "moduleTitle": "Topics in Long-Term Liabilities and Equity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module08_Topics_in_Long-Term_Liabilities_and_Equity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the financial statement presentation of and disclosures relating to long-term liabilities and share-based compensation",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M08",
+    "moduleTitle": "Topics in Long-Term Liabilities and Equity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module08_Topics_in_Long-Term_Liabilities_and_Equity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "contrast accounting profit, taxable income, taxes payable, and income tax expense and temporary versus permanent differences between accounting profit and taxable income",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M09",
+    "moduleTitle": "Analysis of Income Taxes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module09_Analysis_of_Income_Taxes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how deferred tax liabilities and assets are created and the factors that determine how a company’s deferred tax liabilities and assets should be treated for the purposes of financial analysis",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M09",
+    "moduleTitle": "Analysis of Income Taxes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module09_Analysis_of_Income_Taxes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate, interpret, and contrast an issuer’s effective tax rate, statutory tax rate, and cash tax rate",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M09",
+    "moduleTitle": "Analysis of Income Taxes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module09_Analysis_of_Income_Taxes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze disclosures relating to deferred tax items and the effective tax rate reconciliation and explain how information included in these disclosures affects a company’s financial statements and financial ratios 9 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 9 Analysis of Income Taxes 282",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M09",
+    "moduleTitle": "Analysis of Income Taxes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module09_Analysis_of_Income_Taxes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare financial reporting quality with the quality of reported results (including quality of earnings, cash flow, and balance sheet items)",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe a spectrum for assessing financial reporting quality",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the difference between conservative and aggressive accounting",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe motivations that might cause management to issue financial reports that are not high quality and conditions that are conducive to issuing low-quality, or even fraudulent, financial reports",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe mechanisms that discipline financial reporting quality and the potential limitations of those mechanisms",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe presentation choices, including non-GAAP measures, that could be used to influence an analyst’s opinion",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe accounting methods (choices and estimates) that could be used to manage earnings, cash flow, and balance sheet items",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe accounting warning signs and methods for detecting manipulation of information in financial reports 10 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 10 Financial Reporting Quality 318",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M10",
+    "moduleTitle": "Financial Reporting Quality",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module10_Financial_Reporting_Quality.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe tools and techniques used in financial analysis, including their uses and limitations",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret activity, liquidity, solvency, and profitability ratios",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe relationships among ratios and evaluate a company using ratio analysis",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "demonstrate the application of DuPont analysis of return on equity and calculate and interpret effects of changes in its components",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the uses of industry-specific ratios used in financial analysis",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how ratio analysis and other techniques can be used to model and forecast earnings 11 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 11 Financial Analysis Techniques 388",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M11",
+    "moduleTitle": "Financial Analysis Techniques",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module11_Financial_Analysis_Techniques.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "demonstrate the development of a sales-based pro forma company model",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M12",
+    "moduleTitle": "Introduction to Financial Statement Modeling",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module12_Introduction_to_Financial_Statement_Modeling.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how behavioral factors affect analyst forecasts and recommend remedial actions for analyst biases",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M12",
+    "moduleTitle": "Introduction to Financial Statement Modeling",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module12_Introduction_to_Financial_Statement_Modeling.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how the competitive position of a company based on a Porter’s five forces analysis affects prices and costs",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M12",
+    "moduleTitle": "Introduction to Financial Statement Modeling",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module12_Introduction_to_Financial_Statement_Modeling.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how to forecast industry and company sales and costs when they are subject to price inflation or deflation",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M12",
+    "moduleTitle": "Introduction to Financial Statement Modeling",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module12_Introduction_to_Financial_Statement_Modeling.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain considerations in the choice of an explicit forecast horizon and an analyst’s choices in developing projections beyond the short-term forecast horizon 12 The two major accounting standard setters are as follows: 1) the International Accounting Standards Board (IASB) who establishes International Financial Reporting Standards (IFRS) and 2) the Financial Accounting Standards Board (FASB) who establishes US GAAP. Throughout this learning module both standards are referred to and many, but not all, of these two sets of accounting rules are identified. Note: changes in accounting standards as well as new rulings and/or pronouncements issued after the publication of this learning module may cause some of the information to become dated. Learning Module 12 Introduction to Financial Statement Modeling 454",
+    "level": "Level I",
+    "topic": "Financial Statement Analysis",
+    "moduleId": "V4_FSA-M12",
+    "moduleTitle": "Introduction to Financial Statement Modeling",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V4_FSA/Module12_Introduction_to_Financial_Statement_Modeling.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the main functions of the financial system",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe classifications of assets and markets",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the major types of securities, currencies, contracts, commodities, and real assets that trade in organized markets, including their distinguishing characteristics and major subtypes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of financial intermediaries and services that they provide",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare positions an investor can take in an asset",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the leverage ratio, the rate of return on a margin transaction, and the security price at which the investor would receive a margin call",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare execution, validity, and clearing instructions",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare market orders with limit orders",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define primary and secondary markets and explain how secondary markets support primary markets",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how securities, contracts, and currencies are traded in quote-driven, order-driven, and brokered markets",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics of a well-functioning financial system",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe objectives of market regulation 1 Learning Module 1 Market Organization and Structure 4",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M01",
+    "moduleTitle": "Market Organization and Structure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module01_Market_Organization_and_Structure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe a security market index",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the value, price return, and total return of an index",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the choices and issues in index construction and management",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the different weighting methods used in index construction",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and analyze the value and return of an index given its weighting method",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe rebalancing and reconstitution of an index",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe uses of security market indexes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of equity indexes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare types of security market indexes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of fixed-income indexes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe indexes representing alternative investments",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M02",
+    "moduleTitle": "Security Market Indexes",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module02_Security_Market_Indexes.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe market efficiency and related concepts, including their importance to investment practitioners contrast market value and intrinsic value",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M03",
+    "moduleTitle": "Market Efficiency",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module03_Market_Efficiency.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain factors that affect a market’s efficiency contrast weak-form, semi-strong-form, and strong-form market efficiency",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M03",
+    "moduleTitle": "Market Efficiency",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module03_Market_Efficiency.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the implications of each form of market efficiency for fundamental analysis, technical analysis, and the choice between active and passive portfolio management",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M03",
+    "moduleTitle": "Market Efficiency",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module03_Market_Efficiency.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe market anomalies",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M03",
+    "moduleTitle": "Market Efficiency",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module03_Market_Efficiency.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe behavioral finance and its potential relevance to understanding market anomalies",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M03",
+    "moduleTitle": "Market Efficiency",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module03_Market_Efficiency.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics of types of equity securities",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe differences in voting rights and other ownership characteristics among different equity classes",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare and contrast public and private equity securities",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe methods for investing in non-domestic equity securities",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the risk and return characteristics of different types of equity securities",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the role of equity securities in the financing of a company’s assets contrast the market value and book value of equity securities",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare a company’s cost of equity, its (accounting) return on equity, and investors’ required rates of return",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M04",
+    "moduleTitle": "Overview of Equity Securities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module04_Overview_of_Equity_Securities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the elements that should be covered in a thorough company research report",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M05",
+    "moduleTitle": "Company Analysis Past and Present",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module05_Company_Analysis_Past_and_Present.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "determine a company’s business model",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M05",
+    "moduleTitle": "Company Analysis Past and Present",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module05_Company_Analysis_Past_and_Present.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate a company’s revenue and revenue drivers, including pricing power",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M05",
+    "moduleTitle": "Company Analysis Past and Present",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module05_Company_Analysis_Past_and_Present.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate a company’s operating profitability and working capital using key measures",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M05",
+    "moduleTitle": "Company Analysis Past and Present",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module05_Company_Analysis_Past_and_Present.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate a company’s capital investments and capital structure",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M05",
+    "moduleTitle": "Company Analysis Past and Present",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module05_Company_Analysis_Past_and_Present.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the purposes of, and steps involved in, industry and competitive analysis",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M06",
+    "moduleTitle": "Industry and Competitive Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module06_Industry_and_Competitive_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe industry classification methods and compare methods by which companies can be grouped",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M06",
+    "moduleTitle": "Industry and Competitive Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module06_Industry_and_Competitive_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "determine an industry’s size, growth characteristics, profitability, and market share trends",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M06",
+    "moduleTitle": "Industry and Competitive Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module06_Industry_and_Competitive_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze an industry’s structure and external influences using Porter’s Five Forces and PESTLE frameworks",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M06",
+    "moduleTitle": "Industry and Competitive Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module06_Industry_and_Competitive_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate the competitive strategy and position of a company",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M06",
+    "moduleTitle": "Industry and Competitive Analysis",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module06_Industry_and_Competitive_Analysis.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain principles and approaches to forecasting a company’s financial results and position",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M07",
+    "moduleTitle": "Company Analysis Forecasting",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module07_Company_Analysis_Forecasting.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain approaches to forecasting a company’s revenues",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M07",
+    "moduleTitle": "Company Analysis Forecasting",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module07_Company_Analysis_Forecasting.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain approaches to forecasting a company’s operating expenses and working capital",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M07",
+    "moduleTitle": "Company Analysis Forecasting",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module07_Company_Analysis_Forecasting.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain approaches to forecasting a company’s capital investments and capital structure",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M07",
+    "moduleTitle": "Company Analysis Forecasting",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module07_Company_Analysis_Forecasting.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the use of scenario analysis in forecasting",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M07",
+    "moduleTitle": "Company Analysis Forecasting",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module07_Company_Analysis_Forecasting.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "evaluate whether a security, given its current market price and a value estimate, is overvalued, fairly valued, or undervalued by the market",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe major categories of equity valuation models",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe regular cash dividends, extra dividends, stock dividends, stock splits, reverse stock splits, and share repurchases",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe dividend payment chronology",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the rationale for using present value models to value equity and describe the dividend discount and free-cash-flow-to-equity models",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain advantages and disadvantages of each category of valuation model",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate the intrinsic value of a non-callable, non-convertible preferred stock",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the intrinsic value of an equity security based on the Gordon (constant) growth dividend discount model or a two-stage dividend discount model, as appropriate",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify characteristics of companies for which the constant growth or a multistage dividend discount model is appropriate",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the rationale for using price multiples to value equity, how the price to earnings multiple relates to fundamentals, and the use of multiples based on comparables",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the following multiples: price to earnings, price to an estimate of operating cash flow, price to sales, and price to book value",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe enterprise value multiples and their use in estimating equity value",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe asset-based valuation models and their use in estimating equity value 8 Learning Module 8 Equity Valuation: Concepts and Basic Tools 336",
+    "level": "Level I",
+    "topic": "Equity Investments",
+    "moduleId": "V5_Equity-M08",
+    "moduleTitle": "Equity Valuation Concepts and Basic Tools",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V5_Equity/Module08_Equity_Valuation_Concepts_and_Basic_Tools.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the features of a fixed-income security",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M01",
+    "moduleTitle": "Fixed-Income Instrument Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module01_Fixed-Income_Instrument_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the contents of a bond indenture and contrast affirmative and negative covenants",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M01",
+    "moduleTitle": "Fixed-Income Instrument Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module01_Fixed-Income_Instrument_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe common cash flow structures of fixed-income instruments and contrast cash flow contingency provisions that benefit issuers and investors",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M02",
+    "moduleTitle": "Fixed-Income Cash Flows and Types",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module02_Fixed-Income_Cash_Flows_and_Types.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how legal, regulatory, and tax considerations affect the issuance and trading of fixed-income securities",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M02",
+    "moduleTitle": "Fixed-Income Cash Flows and Types",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module02_Fixed-Income_Cash_Flows_and_Types.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe fixed-income market segments and their issuer and investor participants",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M03",
+    "moduleTitle": "Fixed-Income Issuance and Trading",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module03_Fixed-Income_Issuance_and_Trading.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of fixed-income indexes",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M03",
+    "moduleTitle": "Fixed-Income Issuance and Trading",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module03_Fixed-Income_Issuance_and_Trading.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare primary and secondary fixed-income markets to equity markets",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M03",
+    "moduleTitle": "Fixed-Income Issuance and Trading",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module03_Fixed-Income_Issuance_and_Trading.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare short-term funding alternatives available to corporations and financial institutions",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M04",
+    "moduleTitle": "Fixed-Income Markets for Corporate Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module04_Fixed-Income_Markets_for_Corporate_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe repurchase agreements (repos), their uses, and their benefits and risks contrast the long-term funding of investment-grade versus high-yield corporate issuers",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M04",
+    "moduleTitle": "Fixed-Income Markets for Corporate Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module04_Fixed-Income_Markets_for_Corporate_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe funding choices by sovereign and non-sovereign governments, quasi-government entities, and supranational agencies contrast the issuance and trading of government and corporate fixed-income instruments",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M05",
+    "moduleTitle": "Fixed-Income Markets for Government Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module05_Fixed-Income_Markets_for_Government_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate a bond’s price given a yield-to-maturity on or between coupon dates",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M06",
+    "moduleTitle": "Fixed-Income Bond Valuation Prices and Yields",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module06_Fixed-Income_Bond_Valuation_Prices_and_Yields.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify the relationships among a bond’s price, coupon rate, maturity, and yield-to-maturity",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M06",
+    "moduleTitle": "Fixed-Income Bond Valuation Prices and Yields",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module06_Fixed-Income_Bond_Valuation_Prices_and_Yields.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe matrix pricing",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M06",
+    "moduleTitle": "Fixed-Income Bond Valuation Prices and Yields",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module06_Fixed-Income_Bond_Valuation_Prices_and_Yields.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate annual yield on a bond for varying compounding periods in a year",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M07",
+    "moduleTitle": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module07_Yield_and_Yield_Spread_Measures_for_Fixed-Rate_Bonds.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare, calculate, and interpret yield and yield spread measures for fixed-rate bonds",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M07",
+    "moduleTitle": "Yield and Yield Spread Measures for Fixed-Rate Bonds",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module07_Yield_and_Yield_Spread_Measures_for_Fixed-Rate_Bonds.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret yield spread measures for floating-rate instruments",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M08",
+    "moduleTitle": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module08_Yield_and_Yield_Spread_Measures_for_Floating-Rate_Instruments.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret yield measures for money market instruments",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M08",
+    "moduleTitle": "Yield and Yield Spread Measures for Floating-Rate Instruments",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module08_Yield_and_Yield_Spread_Measures_for_Floating-Rate_Instruments.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define spot rates and the spot curve, and calculate the price of a bond using spot rates",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M09",
+    "moduleTitle": "The Term Structure of Interest Rates Spot Par and Forward Curves",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module09_The_Term_Structure_of_Interest_Rates_Spot_Par_and_Forward_Curves.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define par and forward rates, and calculate par rates, forward rates from spot rates, spot rates from forward rates, and the price of a bond using forward rates",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M09",
+    "moduleTitle": "The Term Structure of Interest Rates Spot Par and Forward Curves",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module09_The_Term_Structure_of_Interest_Rates_Spot_Par_and_Forward_Curves.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the spot curve, par curve, and forward curve",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M09",
+    "moduleTitle": "The Term Structure of Interest Rates Spot Par and Forward Curves",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module09_The_Term_Structure_of_Interest_Rates_Spot_Par_and_Forward_Curves.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the sources of return from investing in a fixed-rate bond; describe the relationships among a bond’s holding period return, its Macaulay duration, and the investment horizon; define, calculate, and interpret Macaulay duration.",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M10",
+    "moduleTitle": "Interest Rate Risk and Return",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module10_Interest_Rate_Risk_and_Return.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define, calculate, and interpret modified duration, money duration, and the price value of a basis point (PVBP)",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M11",
+    "moduleTitle": "Yield-Based Bond Duration Measures and Properties",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module11_Yield-Based_Bond_Duration_Measures_and_Properties.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how a bond’s maturity, coupon, and yield level affect its interest rate risk",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M11",
+    "moduleTitle": "Yield-Based Bond Duration Measures and Properties",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module11_Yield-Based_Bond_Duration_Measures_and_Properties.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret convexity and describe the convexity adjustment",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M12",
+    "moduleTitle": "Yield-Based Bond Convexity and Portfolio Properties",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module12_Yield-Based_Bond_Convexity_and_Portfolio_Properties.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate the percentage price change of a bond for a specified change in yield, given the bond’s duration and convexity",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M12",
+    "moduleTitle": "Yield-Based Bond Convexity and Portfolio Properties",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module12_Yield-Based_Bond_Convexity_and_Portfolio_Properties.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate portfolio duration and convexity and explain the limitations of these measures",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M12",
+    "moduleTitle": "Yield-Based Bond Convexity and Portfolio Properties",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module12_Yield-Based_Bond_Convexity_and_Portfolio_Properties.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain why effective duration and effective convexity are the most appropriate measures of interest rate risk for bonds with embedded options",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M13",
+    "moduleTitle": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module13_Curve-Based_and_Empirical_Fixed-Income_Risk_Measures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate the percentage price change of a bond for a specified change in benchmark yield, given the bond’s effective duration and convexity",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M13",
+    "moduleTitle": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module13_Curve-Based_and_Empirical_Fixed-Income_Risk_Measures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define key rate duration and describe its use to measure price sensitivity of fixed-income instruments to benchmark yield curve changes",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M13",
+    "moduleTitle": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module13_Curve-Based_and_Empirical_Fixed-Income_Risk_Measures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the difference between empirical duration and analytical duration",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M13",
+    "moduleTitle": "Curve-Based and Empirical Fixed-Income Risk Measures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module13_Curve-Based_and_Empirical_Fixed-Income_Risk_Measures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe credit risk and its components, probability of default and loss given default",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M14",
+    "moduleTitle": "Credit Risk",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module14_Credit_Risk.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the uses of ratings from credit rating agencies and their limitations",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M14",
+    "moduleTitle": "Credit Risk",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module14_Credit_Risk.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe macroeconomic, market, and issuer-specific factors that influence the level and volatility of yield spreads",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M14",
+    "moduleTitle": "Credit Risk",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module14_Credit_Risk.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain special considerations when evaluating the credit of sovereign and non-sovereign government debt issuers and issues",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M15",
+    "moduleTitle": "Credit Analysis for Government Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module15_Credit_Analysis_for_Government_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the qualitative and quantitative factors used to evaluate a corporate borrower’s creditworthiness",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M16",
+    "moduleTitle": "Credit Analysis for Corporate Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module16_Credit_Analysis_for_Corporate_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret financial ratios used in credit analysis",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M16",
+    "moduleTitle": "Credit Analysis for Corporate Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module16_Credit_Analysis_for_Corporate_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the seniority rankings of debt, secured versus unsecured debt and the priority of claims in bankruptcy, and their impact on credit ratings",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M16",
+    "moduleTitle": "Credit Analysis for Corporate Issuers",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module16_Credit_Analysis_for_Corporate_Issuers.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain benefits of securitization for issuers, investors, economies, and financial markets",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M17",
+    "moduleTitle": "Fixed-Income Securitization",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module17_Fixed-Income_Securitization.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe securitization, including the parties and the roles they play",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M17",
+    "moduleTitle": "Fixed-Income Securitization",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module17_Fixed-Income_Securitization.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics and risks of covered bonds and how they differ from other asset-backed securities",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M18",
+    "moduleTitle": "Asset-Backed Security ABS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module18_Asset-Backed_Security_ABS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe typical credit enhancement structures used in securitizations",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M18",
+    "moduleTitle": "Asset-Backed Security ABS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module18_Asset-Backed_Security_ABS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types and characteristics of non-mortgage asset-backed securities, including the cash flows and risks of each type",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M18",
+    "moduleTitle": "Asset-Backed Security ABS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module18_Asset-Backed_Security_ABS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe collateralized debt obligations, including their cash flows and risks",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M18",
+    "moduleTitle": "Asset-Backed Security ABS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module18_Asset-Backed_Security_ABS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define prepayment risk and describe time tranching structures in securitizations and their purpose",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M19",
+    "moduleTitle": "Mortgage-Backed Security MBS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module19_Mortgage-Backed_Security_MBS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe fundamental features of residential mortgage loans that are securitized",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M19",
+    "moduleTitle": "Mortgage-Backed Security MBS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module19_Mortgage-Backed_Security_MBS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types and characteristics of residential mortgage-backed securities, including mortgage pass-through securities and collateralized mortgage obligations, and explain the cash flows and risks for each type",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M19",
+    "moduleTitle": "Mortgage-Backed Security MBS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module19_Mortgage-Backed_Security_MBS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics and risks of commercial mortgage-backed securities",
+    "level": "Level I",
+    "topic": "Fixed Income",
+    "moduleId": "V6_FI-M19",
+    "moduleTitle": "Mortgage-Backed Security MBS Instrument and Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V6_FI/Module19_Mortgage-Backed_Security_MBS_Instrument_and_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define a derivative and describe basic features of a derivative instrument",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M01",
+    "moduleTitle": "Derivative Instrument and Derivative Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module01_Derivative_Instrument_and_Derivative_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the basic features of derivative markets, and contrast over-the-counter and exchange-traded derivative markets",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M01",
+    "moduleTitle": "Derivative Instrument and Derivative Market Features",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module01_Derivative_Instrument_and_Derivative_Market_Features.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define forward contracts, futures contracts, swaps, options (calls and puts), and credit derivatives and compare their basic characteristics",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M02",
+    "moduleTitle": "Forward Commitment and Contingent Claim Features and Instruments",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module02_Forward_Commitment_and_Contingent_Claim_Features_and_Instruments.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "determine the value at expiration and profit from a long or a short position in a call or put option contrast forward commitments with contingent claims",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M02",
+    "moduleTitle": "Forward Commitment and Contingent Claim Features and Instruments",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module02_Forward_Commitment_and_Contingent_Claim_Features_and_Instruments.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe benefits and risks of derivative instruments",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M03",
+    "moduleTitle": "Derivative Benefits Risks and Issuer and Investor Uses",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module03_Derivative_Benefits_Risks_and_Issuer_and_Investor_Uses.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the use of derivatives among issuers and investors",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M03",
+    "moduleTitle": "Derivative Benefits Risks and Issuer and Investor Uses",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module03_Derivative_Benefits_Risks_and_Issuer_and_Investor_Uses.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how the concepts of arbitrage and replication are used in pricing derivatives",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M04",
+    "moduleTitle": "Arbitrage Replication and the Cost of Carry in Pricing Derivatives",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module04_Arbitrage_Replication_and_the_Cost_of_Carry_in_Pricing_Derivatives.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the difference between the spot and expected future price of an underlying and the cost of carry associated with holding the underlying asset",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M04",
+    "moduleTitle": "Arbitrage Replication and the Cost of Carry in Pricing Derivatives",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module04_Arbitrage_Replication_and_the_Cost_of_Carry_in_Pricing_Derivatives.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how the value and price of a forward contract are determined at initiation, during the life of the contract, and at expiration",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M05",
+    "moduleTitle": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module05_Pricing_and_Valuation_of_Forward_Contracts_and_for_an_Underlying_with_Varying_Maturities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how forward rates are determined for interest rate forward contracts and describe the uses of these forward rates.",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M05",
+    "moduleTitle": "Pricing and Valuation of Forward Contracts and for an Underlying with Varying Maturities",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module05_Pricing_and_Valuation_of_Forward_Contracts_and_for_an_Underlying_with_Varying_Maturities.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare the value and price of forward and futures contracts",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M06",
+    "moduleTitle": "Pricing and Valuation of Futures Contracts",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module06_Pricing_and_Valuation_of_Futures_Contracts.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain why forward and futures prices differ",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M06",
+    "moduleTitle": "Pricing and Valuation of Futures Contracts",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module06_Pricing_and_Valuation_of_Futures_Contracts.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how swap contracts are similar to but different from a series of forward contracts contrast the value and price of swaps",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M07",
+    "moduleTitle": "Pricing and Valuation of Interest Rates and Other Swaps",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module07_Pricing_and_Valuation_of_Interest_Rates_and_Other_Swaps.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the exercise value, moneyness, and time value of an option contrast the use of arbitrage and replication concepts in pricing forward commitments and contingent claims",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M08",
+    "moduleTitle": "Pricing and Valuation of Options",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module08_Pricing_and_Valuation_of_Options.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify the factors that determine the value of an option and describe how each factor affects the value of an option",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M08",
+    "moduleTitle": "Pricing and Valuation of Options",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module08_Pricing_and_Valuation_of_Options.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain put–call parity for European options",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M09",
+    "moduleTitle": "Option Replication Using Put-Call Parity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module09_Option_Replication_Using_Put-Call_Parity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain put–call forward parity for European options",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M09",
+    "moduleTitle": "Option Replication Using Put-Call Parity",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module09_Option_Replication_Using_Put-Call_Parity.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how to value a derivative using a one-period binomial model",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M10",
+    "moduleTitle": "Valuing a Derivative Using a One-Period Binomial Model",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module10_Valuing_a_Derivative_Using_a_One-Period_Binomial_Model.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the concept of risk neutrality in derivatives pricing",
+    "level": "Level I",
+    "topic": "Derivatives",
+    "moduleId": "V7_Deriv-M10",
+    "moduleTitle": "Valuing a Derivative Using a One-Period Binomial Model",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V7_Deriv/Module10_Valuing_a_Derivative_Using_a_One-Period_Binomial_Model.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe features and categories of alternative investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M01",
+    "moduleTitle": "Alternative Investment Features Methods and Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module01_Alternative_Investment_Features_Methods_and_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare direct investment, co-investment, and fund investment methods for alternative investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M01",
+    "moduleTitle": "Alternative Investment Features Methods and Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module01_Alternative_Investment_Features_Methods_and_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe investment ownership and compensation structures commonly used in alternative investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M01",
+    "moduleTitle": "Alternative Investment Features Methods and Structures",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module01_Alternative_Investment_Features_Methods_and_Structures.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the performance appraisal of alternative investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M02",
+    "moduleTitle": "Alternative Investment Performance and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module02_Alternative_Investment_Performance_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret alternative investment returns both before and after fees",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M02",
+    "moduleTitle": "Alternative Investment Performance and Returns",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module02_Alternative_Investment_Performance_and_Returns.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain features of private equity and its investment characteristics",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M03",
+    "moduleTitle": "Investments in Private Capital Equity and Debt",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module03_Investments_in_Private_Capital_Equity_and_Debt.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain features of private debt and its investment characteristics",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M03",
+    "moduleTitle": "Investments in Private Capital Equity and Debt",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module03_Investments_in_Private_Capital_Equity_and_Debt.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the diversification benefits that private capital can provide",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M03",
+    "moduleTitle": "Investments in Private Capital Equity and Debt",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module03_Investments_in_Private_Capital_Equity_and_Debt.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain features and characteristics of real estate",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M04",
+    "moduleTitle": "Real Estate and Infrastructure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module04_Real_Estate_and_Infrastructure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the investment characteristics of real estate investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M04",
+    "moduleTitle": "Real Estate and Infrastructure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module04_Real_Estate_and_Infrastructure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain features and characteristics of infrastructure",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M04",
+    "moduleTitle": "Real Estate and Infrastructure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module04_Real_Estate_and_Infrastructure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the investment characteristics of infrastructure investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M04",
+    "moduleTitle": "Real Estate and Infrastructure",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module04_Real_Estate_and_Infrastructure.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain features of raw land, timberland, and farmland and their investment characteristics",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M05",
+    "moduleTitle": "Natural Resources",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module05_Natural_Resources.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe features of commodities and their investment characteristics",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M05",
+    "moduleTitle": "Natural Resources",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module05_Natural_Resources.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze sources of risk, return, and diversification among natural resource investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M05",
+    "moduleTitle": "Natural Resources",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module05_Natural_Resources.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain investment features of hedge funds and contrast them with other asset classes",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M06",
+    "moduleTitle": "Hedge Funds",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module06_Hedge_Funds.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe investment forms and vehicles used in hedge fund investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M06",
+    "moduleTitle": "Hedge Funds",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module06_Hedge_Funds.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze sources of risk, return, and diversification among hedge fund investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M06",
+    "moduleTitle": "Hedge Funds",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module06_Hedge_Funds.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe financial applications of distributed ledger technology",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M07",
+    "moduleTitle": "Introduction to Digital Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module07_Introduction_to_Digital_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain investment features of digital assets and contrast them with other asset classes",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M07",
+    "moduleTitle": "Introduction to Digital Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module07_Introduction_to_Digital_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe investment forms and vehicles used in digital asset investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M07",
+    "moduleTitle": "Introduction to Digital Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module07_Introduction_to_Digital_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "analyze sources of risk, return, and diversification among digital asset investments",
+    "level": "Level I",
+    "topic": "Alternative Investments",
+    "moduleId": "V8_Alts-M07",
+    "moduleTitle": "Introduction to Digital Assets",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V8_Alts/Module07_Introduction_to_Digital_Assets.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe characteristics of the major asset classes that investors consider in forming portfolios",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain risk aversion and its implications for portfolio selection",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the selection of an optimal portfolio, given an investor’s utility (or risk aversion) and the capital allocation line",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the mean, variance, and covariance (or correlation) of asset returns based on historical data",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret portfolio standard deviation",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the effect on a portfolio’s risk of investing in assets that are less than perfectly correlated",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe and interpret the minimum-variance and efficient frontiers of risky assets and the global minimum-variance portfolio",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M01",
+    "moduleTitle": "Portfolio Risk and Return Part I",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module01_Portfolio_Risk_and_Return_Part_I.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the implications of combining a risk-free asset with a portfolio of risky assets",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the capital allocation line (CAL) and the capital market line (CML)",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain systematic and nonsystematic risk, including why an investor should not expect to receive additional return for bearing nonsystematic risk",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain return generating models (including the market model) and their uses",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret beta",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the capital asset pricing model (CAPM), including its assumptions, and the security market line (SML)",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the expected return of an asset using the CAPM",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe and demonstrate applications of the CAPM and the SML",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "calculate and interpret the Sharpe ratio, Treynor ratio, M2 , and Jensen’s alpha",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M02",
+    "moduleTitle": "Portfolio Risk and Return Part II",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module02_Portfolio_Risk_and_Return_Part_II.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the portfolio approach to investing",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the steps in the portfolio management process",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe types of investors and distinctive characteristics and needs of each",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe defined contribution and defined benefit pension plans",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe aspects of the asset management industry",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe mutual funds and compare them with other pooled investment products",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M03",
+    "moduleTitle": "Portfolio Management An Overview",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module03_Portfolio_Management_An_Overview.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the reasons for a written investment policy statement (IPS)",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the major components of an IPS",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe risk and return objectives and how they may be developed for a client",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the difference between the willingness and the ability (capacity) to take risk in analyzing an investor’s financial risk tolerance",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the investment constraints of liquidity, time horizon, tax concerns, legal and regulatory factors, and unique circumstances and their implications for the choice of portfolio assets",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain the specification of asset classes in relation to asset allocation",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe the principles of portfolio construction and the role of asset allocation in relation to the IPS",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how environmental, social, and governance (ESG) considerations may be integrated into portfolio planning and construction",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M04",
+    "moduleTitle": "Basics of Portfolio Planning and Construction",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module04_Basics_of_Portfolio_Planning_and_Construction.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "compare and contrast cognitive errors and emotional biases",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M05",
+    "moduleTitle": "The Behavioral Biases of Individuals",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module05_The_Behavioral_Biases_of_Individuals.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "discuss commonly recognized behavioral biases and their implications for financial decision making",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M05",
+    "moduleTitle": "The Behavioral Biases of Individuals",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module05_The_Behavioral_Biases_of_Individuals.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe how behavioral biases of investors can lead to market characteristics that may not be explained by traditional finance",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M05",
+    "moduleTitle": "The Behavioral Biases of Individuals",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module05_The_Behavioral_Biases_of_Individuals.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define risk management",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe features of a risk management framework",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "define risk governance and describe elements of effective risk governance",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "explain how risk tolerance affects risk management",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe risk budgeting and its role in risk governance",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "identify financial and non-financial sources of risk and describe how they may interact",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "title": "describe methods for measuring and modifying risk exposures and factors to consider in choosing among the methods",
+    "level": "Level I",
+    "topic": "Portfolio Management",
+    "moduleId": "V9_PM-M06",
+    "moduleTitle": "Introduction to Risk Management",
+    "sourcePdf": "public/CFA_L1_2025_Split_Modules_Master/V9_PM/Module06_Introduction_to_Risk_Management.pdf",
+    "status": "todo",
+    "notes": ""
+  }
+]
